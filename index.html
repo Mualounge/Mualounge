@@ -6,52 +6,72 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MUA Lounge | Makeup Studio & Academy</title>
 <meta name="description" content="MUA Lounge by Muskan - Premium Bridal Makeup Studio and Academy in Patna.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#fffaf7;color:#30201e}
-header{background:#241716;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header{background:#241716;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
 .logo{font-family:Georgia,serif;font-size:26px;letter-spacing:3px}
 nav a{color:white;text-decoration:none;margin:8px;font-size:13px}
-.hero{min-height:570px;background:linear-gradient(120deg,#e8c9bc,#fff4ed);display:flex;align-items:center;padding:80px 9%}
+.hero{min-height:570px;background:linear-gradient(90deg,rgba(36,23,22,.78),rgba(36,23,22,.2)),url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1800') center/cover;display:flex;align-items:center;padding:80px 9%;color:white}
 .hero-content{max-width:650px}
-.hero small{letter-spacing:4px}
+.hero small{letter-spacing:4px;color:#f3d5c8}
 h1{font-family:Georgia,serif;font-size:clamp(45px,8vw,76px);margin:24px 0;line-height:1.1}
-.hero p{font-size:17px;line-height:1.8;color:#654b44}
-.btn{display:inline-block;background:#70413b;color:white;text-decoration:none;padding:15px 27px;margin-top:25px}
+.hero p{font-size:17px;line-height:1.8;color:#fff0e9}
+.btn{display:inline-block;background:#70413b;color:white;text-decoration:none;padding:15px 25px;margin:12px 8px 0 0;border:1px solid #70413b}
+.btn-light{background:transparent;border-color:white}
 section{padding:75px 8%;text-align:center}
 .heading{font-family:Georgia,serif;font-size:42px;margin-bottom:15px}
-.subtitle{color:#826e66;margin-bottom:38px}
+.subtitle{color:#826e66;margin-bottom:38px;line-height:1.7}
 .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
 .service{background:white;padding:38px 22px;border:1px solid #eadbd4}
 .service h3{font-family:Georgia,serif;font-size:24px;margin-bottom:15px}
 .service p{color:#78645e;line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.gallery-item{background:#f3e4dc;overflow:hidden}
+.gallery-item img{width:100%;height:310px;object-fit:cover;display:block}
+.gallery-item p{padding:15px;font-family:Georgia,serif;font-size:19px}
 .about{background:#f3e4dc}
 .about p{max-width:750px;margin:auto;line-height:2;color:#654f49}
 .contact{background:#291b19;color:white}
 .contact p{line-height:2;color:#e5d2ca}
-.contact .btn{background:#bd8876}
+.contact .btn{background:#bd8876;border-color:#bd8876}
 footer{background:#190f0e;color:#d9c6bf;text-align:center;padding:25px;font-size:13px}
-@media(max-width:600px){header{gap:15px}nav a{margin:5px;font-size:12px}.hero{min-height:480px;padding:60px 7%}}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav a{margin:5px;font-size:12px}
+.hero{min-height:480px;padding:60px 7%}
+section{padding:60px 6%}
+.heading{font-size:34px}
+.gallery-item img{height:280px}
+}
 </style>
 </head>
+
 <body>
 <header>
 <div class="logo">MUA LOUNGE</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#studio">Studio</a>
 <a href="#about">About</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
+
 <div class="hero" id="home">
 <div class="hero-content">
 <small>MAKEUP STUDIO & ACADEMY</small>
 <h1>Where Beauty Meets Elegance.</h1>
 <p>Welcome to MUA Lounge by Muskan. Experience luxury makeup, beautiful transformations and timeless bridal looks.</p>
 <a href="#services" class="btn">EXPLORE SERVICES</a>
+<a href="https://wa.me/919006626224?text=Hello%20MUA%20Lounge%21%20I%20want%20to%20enquire%20about%20a%20makeup%20booking." class="btn btn-light">BOOK ON WHATSAPP</a>
 </div>
 </div>
+
 <section id="services">
 <h2 class="heading">Our Services</h2>
 <p class="subtitle">Every look tells a beautiful story.</p>
@@ -64,16 +84,64 @@ footer{background:#190f0e;color:#d9c6bf;text-align:center;padding:25px;font-size
 <div class="service"><h3>Makeup Academy</h3><p>Learn professional makeup skills and build your career.</p></div>
 </div>
 </section>
+
+<section id="gallery">
+<h2 class="heading">Our Makeup Gallery</h2>
+<p class="subtitle">Beauty, artistry and unforgettable transformations.</p>
+<div class="gallery">
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700" alt="Makeup portrait">
+<p>Bridal Beauty</p>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700" alt="Beauty portrait">
+<p>Glamour Look</p>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700" alt="Fashion portrait">
+<p>Party Makeup</p>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Beauty look">
+<p>Elegant Looks</p>
+</div>
+</div>
+</section>
+
+<section id="studio">
+<h2 class="heading">Our Studio</h2>
+<p class="subtitle">A beautiful space for your beauty journey.</p>
+<div class="gallery">
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=700" alt="Beauty studio">
+<p>Studio Space</p>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=700" alt="Salon interior">
+<p>Our Beauty Space</p>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d2?w=700" alt="Salon setup">
+<p>Professional Setup</p>
+</div>
+</div>
+</section>
+
 <section class="about" id="about">
 <h2 class="heading">About MUA Lounge</h2>
 <p>Welcome to MUA Lounge Makeup Studio & Academy by Muskan. Our passion is to enhance natural beauty and create unforgettable transformations. We believe every woman deserves to feel confident, beautiful and special.</p>
 </section>
+
 <section class="contact" id="contact">
 <h2 class="heading">Let's Create Your Look</h2>
 <p>Ready for your beautiful transformation?</p>
 <p>Gola Road, Hanuman Chowk, Danapur, Patna, Bihar, India.</p>
-<a class="btn" href="https://www.instagram.com/">CONTACT US</a>
+<a class="btn" href="https://wa.me/919006626224?text=Hello%20MUA%20Lounge%21%20I%20want%20to%20enquire%20about%20a%20makeup%20booking.">WHATSAPP BOOKING</a>
+<a class="btn" href="https://www.instagram.com/">VISIT INSTAGRAM</a>
+<a class="btn" href="tel:+919006626224">CALL NOW</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Gola+Road+Hanuman+Chowk+Danapur+Patna+Bihar">GET DIRECTIONS</a>
 </section>
+
 <footer>© 2026 MUA Lounge Makeup Studio & Academy. All Rights Reserved.</footer>
 </body>
 </html>
